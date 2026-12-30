@@ -1,4 +1,4 @@
-# StyleForge
+# Neural Style Transfer
 
 > Turn any photo into a painting: neural style transfer in PyTorch (VGG19-BN features, LBFGS optimisation, Gram-matrix style loss), with a PyQt5 desktop GUI and a batch command line.
 

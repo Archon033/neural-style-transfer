@@ -1,4 +1,4 @@
-# StyleForge
+# Neural Style Transfer
 
 > 把任意照片变成一幅画：Gatys 方法的神经风格迁移（VGG19-BN 提特征、LBFGS 优化输出图、Gram 矩阵算风格损失），带 PyQt5 界面与批量命令行。
 
