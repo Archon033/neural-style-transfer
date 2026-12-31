@@ -51,6 +51,8 @@ python aa.py -c images/a.png images/Mona_lisa.jpg -s images/d.jpg images/c.jpg i
 python aa.py -c images/a.png -s images/d.jpg --size 512 --steps 400 --device cpu
 ```
 
+`images/b.jpg` is an original, procedurally drawn landscape for the examples.
+
 All flags: `--content/-c`, `--style/-s` (both space separated), `--out/-o`, `--out-dir`, `--steps` (700), `--size`, `--content-weight` (1.0), `--style-weight` (1e9), `--tv-weight` (1e-6), `--device {auto,cuda,cpu}`. Progress is printed every 10 %. The GUI keeps working as before and always runs a single pair.
 
 ## Results

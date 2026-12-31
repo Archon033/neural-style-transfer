@@ -51,6 +51,8 @@ python aa.py -c images/a.png images/Mona_lisa.jpg -s images/d.jpg images/c.jpg i
 python aa.py -c images/a.png -s images/d.jpg --size 512 --steps 400 --device cpu
 ```
 
+`images/b.jpg` 是通过程序绘制的原创示例风景图。
+
 全部参数：`--content/-c`、`--style/-s`（都用空格分隔多个路径）、`--out/-o`、`--out-dir`、`--steps`（700）、`--size`、`--content-weight`（1.0）、`--style-weight`（1e9）、`--tv-weight`（1e-6）、`--device {auto,cuda,cpu}`。进度每 10% 打印一次。界面照旧只跑单组。
 
 ## 效果

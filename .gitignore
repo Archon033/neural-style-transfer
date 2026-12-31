@@ -16,3 +16,10 @@ output*.jpg
 
 # 课程论文与报告含个人信息，不入库
 docs/reports/*.docx
+
+# Local reports, model weights, and build artifacts
+docs/reports/
+*.docx
+model/hub/
+*.pth
+*.pt
